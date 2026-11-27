@@ -1,8 +1,24 @@
 {
   "mcpServers": {
-    "ak-sessions": { "type": "http", "url": "https://mcp.ak.farm/claude" },
-    "ak-memory": { "type": "http", "url": "https://mcp.ak.farm/memory" },
-    "pleading-paper": { "type": "http", "url": "https://mcp.ak.farm/pleading-paper" },
-    "ak-ci": { "type": "http", "url": "https://mcp.ak.farm/ci" }
+    "ak-sessions": {
+      "type": "http",
+      "url": "https://mcp.ak.farm/claude"
+    },
+    "ak-memory": {
+      "type": "http",
+      "url": "https://mcp.ak.farm/memory"
+    },
+    "pleading-paper": {
+      "type": "http",
+      "url": "https://mcp.ak.farm/pleading-paper"
+    },
+    "ak-ci": {
+      "type": "http",
+      "url": "https://mcp.ak.farm/ci"
+    },
+    "ak-finance": {
+      "type": "http",
+      "url": "https://mcp.ak.farm/finance"
+    }
   }
 }

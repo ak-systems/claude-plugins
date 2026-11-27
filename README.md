@@ -13,6 +13,7 @@ In Claude Code: `claude plugin marketplace add ak-systems/claude-plugins`, then 
 | ak-memory | https://mcp.ak.farm/memory | the shared memory |
 | pleading-paper | https://mcp.ak.farm/pleading-paper | cases and documents |
 | ak-ci | https://mcp.ak.farm/ci | read-only CI: why a build failed, logs, tests, deploys, Pulumi plans |
+| ak-finance | https://mcp.ak.farm/finance | finance.ak.farm: documents, facts, scenarios and the simulator (read; writes ask first) |
 
 These URLs are not secrets. `mcp.ak.farm` answers only Anthropic's servers, and each connector needs its own sign-in, which only the owner can give.
 To sign in: open claude.ak.farm > Settings > Connected apps on the home network, click "Allow a new connection for 10 minutes", then connect each one and approve.

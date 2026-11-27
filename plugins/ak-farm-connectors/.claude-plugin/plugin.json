@@ -1,8 +1,10 @@
 {
   "name": "ak-farm-connectors",
   "displayName": "ak.farm connectors",
-  "version": "0.1.0",
-  "description": "claude.ak.farm sessions, ak-memory, pleading-paper and ci-console as connectors. Each signs in through claude.ak.farm (owner only, on the home network, while a new connection is allowed).",
-  "author": { "name": "ak-systems" },
+  "version": "0.2.0",
+  "description": "claude.ak.farm sessions, ak-memory, pleading-paper, ci-console and finance as connectors. Each signs in through claude.ak.farm (owner only, on the home network, while a new connection is allowed).",
+  "author": {
+    "name": "ak-systems"
+  },
   "license": "MIT"
 }
