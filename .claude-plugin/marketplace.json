@@ -1,0 +1,12 @@
+{
+  "name": "ak-farm",
+  "description": "ak.farm's connectors for Claude: sessions, memory, pleading-paper and CI, all behind mcp.ak.farm (Anthropic-only firewall, owner sign-in).",
+  "owner": { "name": "ak-systems" },
+  "plugins": [
+    {
+      "name": "ak-farm-connectors",
+      "source": "./plugins/ak-farm-connectors",
+      "description": "The four ak.farm connectors: claude.ak.farm sessions, ak-memory, pleading-paper and ci-console (read-only build troubleshooting)."
+    }
+  ]
+}
